@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A84D6989DC81604ED441C83 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0256C3130094A723FB58B066 /* SettingsView.swift */; };
+		26EA22754D87AF962F903555 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8456361990DAF11A89E69783 /* HealthKitService.swift */; };
+		2A0C5C0D2C27577F06806D9C /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4601CF0E881F55525C1D8346 /* ProgressView.swift */; };
+		31496342603BB8EA9E6CF227 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16310D4DF89B788C6B5A86C5 /* OnboardingView.swift */; };
+		421052890CD8E631149967C0 /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A2EA55875EEB61F151A2FA9 /* StoreService.swift */; };
+		6132A35ED1D645D9A25B6049 /* WorkoutPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7128CA2F1BE752EFC54F29 /* WorkoutPlayerView.swift */; };
+		69770B25B3801B3B36A73313 /* RecoveryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C435515EBE221979F58E45A5 /* RecoveryEngine.swift */; };
+		719BDF1BA4F4C104FFC4768C /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDB834F52A60CB0C6DFCF6E5 /* WorkoutModels.swift */; };
+		73F6E5A9B368123F8A7A0B0E /* WellStrideApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A724FF4DE403C406489B9F /* WellStrideApp.swift */; };
+		7549FD98FCCCA193D159C977 /* CameraHeartRateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C881CE8AA99CF60385F66BC /* CameraHeartRateService.swift */; };
+		7AA170FCD77706E692D31B10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C9578C2406539AAF807A362 /* Assets.xcassets */; };
+		7F2D0228FF133A7A3BA83B73 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D4DC8FAC47A5932F55122E /* ContentView.swift */; };
+		80A899ACEA048BD6E1A6E10C /* RecoveryScoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CB58497FC5D9245111F2234 /* RecoveryScoreTests.swift */; };
+		8C8BC854BBB62B50F80314B2 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E6CFBB0B3DF28650F22AD4C /* MainTabView.swift */; };
+		90577B989AF92842CDB44C56 /* HeartRateMeasureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74B1AD27E6B03DB5E258041D /* HeartRateMeasureView.swift */; };
+		95800E5CDBFAE716E5E41629 /* RecoveryDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FB8076FFBF969D7979B5D3 /* RecoveryDashboardView.swift */; };
+		A9C2531A4672DFEB83016AA5 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D7AA1188F6E2A04F4E5838 /* PrivacyPolicyView.swift */; };
+		B81D18DB42D4E3C0C9C50975 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0322B4CF69D348547C83D59 /* UserProfile.swift */; };
+		C1F45C84DA2133B19C40F3E2 /* FallAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD10B2E2033C4B7B4DDBA2BE /* FallAlertView.swift */; };
+		D10A81E9EE5147475991D46F /* FallDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0CD6869728F4ED3A518D8CD /* FallDetectionService.swift */; };
+		EA1E4AC3DD71581AE751A5B7 /* RecoveryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3D4A854369AE1189F8C27CB /* RecoveryModels.swift */; };
+		F79174C62FBCB8B0355F6025 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5374D73DC141CC262B893B26 /* PaywallView.swift */; };
+		FF9EC9FFA6B36A4DA0AC220F /* WorkoutStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D872E98786D9D9A00A9804F /* WorkoutStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CEF61C9D7A06A738EFB5B181 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D10E4A2E0046FE8E2E0816E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E0A44F76FB80E6E203123F02;
+			remoteInfo = WellStride;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0256C3130094A723FB58B066 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		0C9578C2406539AAF807A362 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		16310D4DF89B788C6B5A86C5 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		2D872E98786D9D9A00A9804F /* WorkoutStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStore.swift; sourceTree = "<group>"; };
+		3A2EA55875EEB61F151A2FA9 /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
+		3B7128CA2F1BE752EFC54F29 /* WorkoutPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPlayerView.swift; sourceTree = "<group>"; };
+		4601CF0E881F55525C1D8346 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
+		49A724FF4DE403C406489B9F /* WellStrideApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellStrideApp.swift; sourceTree = "<group>"; };
+		5374D73DC141CC262B893B26 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		5E6CFBB0B3DF28650F22AD4C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		74B1AD27E6B03DB5E258041D /* HeartRateMeasureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateMeasureView.swift; sourceTree = "<group>"; };
+		77FB8076FFBF969D7979B5D3 /* RecoveryDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryDashboardView.swift; sourceTree = "<group>"; };
+		7C881CE8AA99CF60385F66BC /* CameraHeartRateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraHeartRateService.swift; sourceTree = "<group>"; };
+		8456361990DAF11A89E69783 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		9CB58497FC5D9245111F2234 /* RecoveryScoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryScoreTests.swift; sourceTree = "<group>"; };
+		A0CD6869728F4ED3A518D8CD /* FallDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallDetectionService.swift; sourceTree = "<group>"; };
+		A6D4DC8FAC47A5932F55122E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AD10B2E2033C4B7B4DDBA2BE /* FallAlertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallAlertView.swift; sourceTree = "<group>"; };
+		B340FA01144B10723A624310 /* WellStrideTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WellStrideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDB834F52A60CB0C6DFCF6E5 /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModels.swift; sourceTree = "<group>"; };
+		C0322B4CF69D348547C83D59 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		C414854DA5795E9F81478FA3 /* WellStride.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WellStride.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C435515EBE221979F58E45A5 /* RecoveryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryEngine.swift; sourceTree = "<group>"; };
+		D00FA537BF8390A560D8D89B /* WellStride.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WellStride.entitlements; sourceTree = "<group>"; };
+		D8D7AA1188F6E2A04F4E5838 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		DF734357D67FEF3093092710 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F3D4A854369AE1189F8C27CB /* RecoveryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		378BE8107C88C6131CE4A8CE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				49A724FF4DE403C406489B9F /* WellStrideApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3A31D5ED98B6D24772DB7C68 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0C9578C2406539AAF807A362 /* Assets.xcassets */,
+				DF734357D67FEF3093092710 /* Info.plist */,
+				D00FA537BF8390A560D8D89B /* WellStride.entitlements */,
+			);
+			name = Resources;
+			path = WellStride/Resources;
+			sourceTree = "<group>";
+		};
+		6DD98DA94A9070F9541D9094 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A6D4DC8FAC47A5932F55122E /* ContentView.swift */,
+				AD10B2E2033C4B7B4DDBA2BE /* FallAlertView.swift */,
+				74B1AD27E6B03DB5E258041D /* HeartRateMeasureView.swift */,
+				5E6CFBB0B3DF28650F22AD4C /* MainTabView.swift */,
+				16310D4DF89B788C6B5A86C5 /* OnboardingView.swift */,
+				5374D73DC141CC262B893B26 /* PaywallView.swift */,
+				D8D7AA1188F6E2A04F4E5838 /* PrivacyPolicyView.swift */,
+				4601CF0E881F55525C1D8346 /* ProgressView.swift */,
+				77FB8076FFBF969D7979B5D3 /* RecoveryDashboardView.swift */,
+				0256C3130094A723FB58B066 /* SettingsView.swift */,
+				3B7128CA2F1BE752EFC54F29 /* WorkoutPlayerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		855405D2D4DAFF7A09DED54F /* WellStrideTests */ = {
+			isa = PBXGroup;
+			children = (
+				9CB58497FC5D9245111F2234 /* RecoveryScoreTests.swift */,
+			);
+			path = WellStrideTests;
+			sourceTree = "<group>";
+		};
+		868090C16E906657F75B0BC2 = {
+			isa = PBXGroup;
+			children = (
+				3A31D5ED98B6D24772DB7C68 /* Resources */,
+				AFF49423F73837E5ED8730B8 /* Sources */,
+				855405D2D4DAFF7A09DED54F /* WellStrideTests */,
+				CFEE63751D5E87D8AF279A0A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AFF49423F73837E5ED8730B8 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				378BE8107C88C6131CE4A8CE /* App */,
+				C75193AAE03870CEA795813A /* Models */,
+				E55928BA3763612674C4E9DC /* Services */,
+				6DD98DA94A9070F9541D9094 /* Views */,
+			);
+			name = Sources;
+			path = WellStride/Sources;
+			sourceTree = "<group>";
+		};
+		C75193AAE03870CEA795813A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F3D4A854369AE1189F8C27CB /* RecoveryModels.swift */,
+				C0322B4CF69D348547C83D59 /* UserProfile.swift */,
+				BDB834F52A60CB0C6DFCF6E5 /* WorkoutModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CFEE63751D5E87D8AF279A0A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C414854DA5795E9F81478FA3 /* WellStride.app */,
+				B340FA01144B10723A624310 /* WellStrideTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E55928BA3763612674C4E9DC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7C881CE8AA99CF60385F66BC /* CameraHeartRateService.swift */,
+				A0CD6869728F4ED3A518D8CD /* FallDetectionService.swift */,
+				8456361990DAF11A89E69783 /* HealthKitService.swift */,
+				C435515EBE221979F58E45A5 /* RecoveryEngine.swift */,
+				3A2EA55875EEB61F151A2FA9 /* StoreService.swift */,
+				2D872E98786D9D9A00A9804F /* WorkoutStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4D64098220C47498B1639F64 /* WellStrideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E39E07AF123933191712EEC /* Build configuration list for PBXNativeTarget "WellStrideTests" */;
+			buildPhases = (
+				FD85FDBB5A3B0FBB9D1CF6EC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BFFD07A20968F726D1E90C1 /* PBXTargetDependency */,
+			);
+			name = WellStrideTests;
+			packageProductDependencies = (
+			);
+			productName = WellStrideTests;
+			productReference = B340FA01144B10723A624310 /* WellStrideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E0A44F76FB80E6E203123F02 /* WellStride */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D996E071BD5CA39FAD2DA64 /* Build configuration list for PBXNativeTarget "WellStride" */;
+			buildPhases = (
+				56823D5903498C3BCF1050F8 /* Sources */,
+				05044F8D72C7D7AEBE0069C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WellStride;
+			packageProductDependencies = (
+			);
+			productName = WellStride;
+			productReference = C414854DA5795E9F81478FA3 /* WellStride.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D10E4A2E0046FE8E2E0816E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					E0A44F76FB80E6E203123F02 = {
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 14F2C78944D5D637E711189F /* Build configuration list for PBXProject "WellStride" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 868090C16E906657F75B0BC2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E0A44F76FB80E6E203123F02 /* WellStride */,
+				4D64098220C47498B1639F64 /* WellStrideTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		05044F8D72C7D7AEBE0069C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AA170FCD77706E692D31B10 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		56823D5903498C3BCF1050F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7549FD98FCCCA193D159C977 /* CameraHeartRateService.swift in Sources */,
+				7F2D0228FF133A7A3BA83B73 /* ContentView.swift in Sources */,
+				C1F45C84DA2133B19C40F3E2 /* FallAlertView.swift in Sources */,
+				D10A81E9EE5147475991D46F /* FallDetectionService.swift in Sources */,
+				26EA22754D87AF962F903555 /* HealthKitService.swift in Sources */,
+				90577B989AF92842CDB44C56 /* HeartRateMeasureView.swift in Sources */,
+				8C8BC854BBB62B50F80314B2 /* MainTabView.swift in Sources */,
+				31496342603BB8EA9E6CF227 /* OnboardingView.swift in Sources */,
+				F79174C62FBCB8B0355F6025 /* PaywallView.swift in Sources */,
+				A9C2531A4672DFEB83016AA5 /* PrivacyPolicyView.swift in Sources */,
+				2A0C5C0D2C27577F06806D9C /* ProgressView.swift in Sources */,
+				95800E5CDBFAE716E5E41629 /* RecoveryDashboardView.swift in Sources */,
+				69770B25B3801B3B36A73313 /* RecoveryEngine.swift in Sources */,
+				EA1E4AC3DD71581AE751A5B7 /* RecoveryModels.swift in Sources */,
+				1A84D6989DC81604ED441C83 /* SettingsView.swift in Sources */,
+				421052890CD8E631149967C0 /* StoreService.swift in Sources */,
+				B81D18DB42D4E3C0C9C50975 /* UserProfile.swift in Sources */,
+				73F6E5A9B368123F8A7A0B0E /* WellStrideApp.swift in Sources */,
+				719BDF1BA4F4C104FFC4768C /* WorkoutModels.swift in Sources */,
+				6132A35ED1D645D9A25B6049 /* WorkoutPlayerView.swift in Sources */,
+				FF9EC9FFA6B36A4DA0AC220F /* WorkoutStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD85FDBB5A3B0FBB9D1CF6EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80A899ACEA048BD6E1A6E10C /* RecoveryScoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4BFFD07A20968F726D1E90C1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E0A44F76FB80E6E203123F02 /* WellStride */;
+			targetProxy = CEF61C9D7A06A738EFB5B181 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		341B9518C460A102F12C80E0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		36C3503D5AA1CB99A47F7629 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cowboystateops.wellstride.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WellStride.app/WellStride";
+			};
+			name = Release;
+		};
+		42B66A31A131DF9F35CBDDD5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cowboystateops.wellstride.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WellStride.app/WellStride";
+			};
+			name = Debug;
+		};
+		82A3AE6425A08A453CC73303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		861FFBC1678D62DBEE72C7E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WellStride/Resources/WellStride.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = WellStride/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cowboystateops.wellstride;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A097EED25C899BED0E23247A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WellStride/Resources/WellStride.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = WellStride/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cowboystateops.wellstride;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14F2C78944D5D637E711189F /* Build configuration list for PBXProject "WellStride" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				341B9518C460A102F12C80E0 /* Debug */,
+				82A3AE6425A08A453CC73303 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D996E071BD5CA39FAD2DA64 /* Build configuration list for PBXNativeTarget "WellStride" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A097EED25C899BED0E23247A /* Debug */,
+				861FFBC1678D62DBEE72C7E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9E39E07AF123933191712EEC /* Build configuration list for PBXNativeTarget "WellStrideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42B66A31A131DF9F35CBDDD5 /* Debug */,
+				36C3503D5AA1CB99A47F7629 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D10E4A2E0046FE8E2E0816E /* Project object */;
+}
