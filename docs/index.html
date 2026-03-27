@@ -3,71 +3,466 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WellStride — Privacy Policy</title>
+    <title>WellStride — Recovery-Based Fitness for Adults 45+</title>
+    <meta name="description" content="Adaptive workouts based on your Apple Watch recovery data. Built for adults who want to move well and live long.">
+    <meta property="og:title" content="WellStride — Move Well. Live Long.">
+    <meta property="og:description" content="Recovery-adaptive workouts for adults 45+. Your Apple Watch data picks today's workout.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://atmksheldon.github.io/wellstride/">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; }
-        h1 { color: #2d6a4f; }
-        h2 { color: #40916c; margin-top: 2em; }
-        .updated { color: #666; font-size: 0.9em; }
-        ul { padding-left: 1.5em; }
-        .highlight { background: #f0fdf4; padding: 12px 16px; border-radius: 8px; border-left: 4px solid #2d6a4f; margin: 1em 0; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #1a1a1a;
+            background: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(160deg, #40916c 0%, #1b4332 40%, #081c15 100%);
+            color: white;
+            padding: 100px 20px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 20%, rgba(74, 222, 128, 0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .hero-content { position: relative; z-index: 1; }
+        .hero-logo {
+            width: 110px;
+            height: 110px;
+            border-radius: 24px;
+            margin-bottom: 28px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+        }
+        .hero h1 {
+            font-size: 3.5em;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+            line-height: 1.1;
+        }
+        .hero .tagline {
+            font-size: 1.4em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+            font-weight: 300;
+            letter-spacing: 0.02em;
+        }
+        .hero .subtitle {
+            font-size: 1.1em;
+            opacity: 0.7;
+            max-width: 540px;
+            margin: 0 auto 44px;
+            font-weight: 300;
+        }
+        .cta-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .app-store-badge {
+            height: 56px;
+            transition: transform 0.2s ease;
+            filter: brightness(1);
+        }
+        .app-store-badge:hover { transform: scale(1.06); }
+        .price-tag {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 100px;
+            font-size: 0.95em;
+            font-weight: 500;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Score Demo */
+        .score-section {
+            padding: 80px 20px;
+            text-align: center;
+            background: #fafffe;
+        }
+        .score-section h2 {
+            font-size: 2.2em;
+            font-weight: 800;
+            color: #1b4332;
+            margin-bottom: 12px;
+        }
+        .score-section .lead {
+            color: #555;
+            max-width: 560px;
+            margin: 0 auto 48px;
+            font-size: 1.05em;
+        }
+        .tiers {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .tier {
+            padding: 24px 20px;
+            border-radius: 16px;
+            width: 170px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .tier:hover { transform: translateY(-4px); }
+        .tier-score {
+            font-size: 2.4em;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .tier-name {
+            font-size: 0.8em;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .tier-desc {
+            font-size: 0.8em;
+            opacity: 0.8;
+        }
+        .tier-build { background: #dcfce7; color: #166534; }
+        .tier-maintain { background: #dbeafe; color: #1e40af; }
+        .tier-restore { background: #fff7ed; color: #9a3412; }
+        .tier-rest { background: #f3e8ff; color: #6b21a8; }
+
+        /* Features */
+        .features {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+        .features h2 {
+            text-align: center;
+            font-size: 2.2em;
+            font-weight: 800;
+            color: #1b4332;
+            margin-bottom: 12px;
+        }
+        .features .lead {
+            text-align: center;
+            color: #555;
+            max-width: 500px;
+            margin: 0 auto 48px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+        .feature-card {
+            padding: 32px;
+            border-radius: 20px;
+            background: #ffffff;
+            border: 1px solid #e8efe9;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .feature-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4em;
+            margin-bottom: 16px;
+        }
+        .fi-green { background: #dcfce7; }
+        .fi-blue { background: #dbeafe; }
+        .fi-red { background: #fee2e2; }
+        .fi-purple { background: #f3e8ff; }
+        .fi-orange { background: #fff7ed; }
+        .fi-teal { background: #ccfbf1; }
+        .feature-card h3 {
+            font-size: 1.1em;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #1b4332;
+        }
+        .feature-card p {
+            font-size: 0.92em;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 100%);
+            padding: 80px 20px;
+        }
+        .how-it-works h2 {
+            text-align: center;
+            font-size: 2.2em;
+            font-weight: 800;
+            color: #1b4332;
+            margin-bottom: 48px;
+        }
+        .steps {
+            max-width: 640px;
+            margin: 0 auto;
+        }
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 36px;
+        }
+        .step-num {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #2d6a4f;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1em;
+            flex-shrink: 0;
+        }
+        .step h3 { margin-bottom: 4px; color: #1b4332; font-weight: 700; }
+        .step p { color: #555; font-size: 0.95em; }
+
+        /* Privacy Banner */
+        .privacy-banner {
+            text-align: center;
+            padding: 72px 20px;
+            background: #081c15;
+            color: white;
+        }
+        .privacy-banner h2 {
+            font-size: 1.8em;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        .privacy-banner p {
+            opacity: 0.7;
+            max-width: 480px;
+            margin: 0 auto 32px;
+            font-size: 1.05em;
+        }
+        .privacy-pills {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .privacy-pill {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 8px 18px;
+            border-radius: 100px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        /* CTA Bottom */
+        .bottom-cta {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .bottom-cta h2 {
+            font-size: 2.2em;
+            font-weight: 800;
+            color: #1b4332;
+            margin-bottom: 12px;
+        }
+        .bottom-cta p {
+            color: #666;
+            margin-bottom: 32px;
+            font-size: 1.05em;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: #999;
+            font-size: 0.85em;
+            border-top: 1px solid #eee;
+        }
+        .footer a { color: #2d6a4f; text-decoration: none; }
+        .footer a:hover { text-decoration: underline; }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero { padding: 60px 20px 50px; }
+            .hero h1 { font-size: 2.4em; }
+            .hero .tagline { font-size: 1.1em; }
+            .tier { width: 140px; padding: 16px; }
+            .tier-score { font-size: 1.8em; }
+            .features h2, .how-it-works h2, .score-section h2, .bottom-cta h2 { font-size: 1.7em; }
+        }
     </style>
 </head>
 <body>
-    <h1>WellStride Privacy Policy</h1>
-    <p class="updated">Last updated: March 26, 2026</p>
 
-    <div class="highlight">
-        <strong>The short version:</strong> Your health data never leaves your device. We do not collect, store, transmit, or sell your personal information. Period.
-    </div>
+    <section class="hero">
+        <div class="hero-content">
+            <img src="icon.png" alt="WellStride" class="hero-logo" onerror="this.style.display='none'">
+            <h1>WellStride</h1>
+            <p class="tagline">Move Well. Live Long.</p>
+            <p class="subtitle">Your Apple Watch knows how you slept. WellStride turns that into the perfect workout for today. Built for adults 45+ who refuse to slow down.</p>
+            <div class="cta-row">
+                <!-- Replace # with your App Store link after approval -->
+                <a href="#">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="app-store-badge">
+                </a>
+                <span class="price-tag">$4.99 one-time &middot; No subscription</span>
+            </div>
+        </div>
+    </section>
 
-    <h2>1. Information We Collect</h2>
-    <p><strong>We collect no personal information.</strong> WellStride does not have user accounts, servers, or cloud storage. All data stays on your iPhone.</p>
+    <section class="score-section">
+        <h2>Your Recovery Picks Your Workout</h2>
+        <p class="lead">Every morning, WellStride calculates a Recovery Score from your sleep, HRV, and heart rate data — then selects a workout matched to what your body can handle.</p>
+        <div class="tiers">
+            <div class="tier tier-build">
+                <div class="tier-score">85</div>
+                <div class="tier-name">Build</div>
+                <div class="tier-desc">Push it. Strength training, 30-45 min.</div>
+            </div>
+            <div class="tier tier-maintain">
+                <div class="tier-score">64</div>
+                <div class="tier-name">Maintain</div>
+                <div class="tier-desc">Stay steady. Moderate work, 25-35 min.</div>
+            </div>
+            <div class="tier tier-restore">
+                <div class="tier-score">38</div>
+                <div class="tier-name">Restore</div>
+                <div class="tier-desc">Move gently. Yoga & mobility, 20-30 min.</div>
+            </div>
+            <div class="tier tier-rest">
+                <div class="tier-score">12</div>
+                <div class="tier-name">Rest</div>
+                <div class="tier-desc">Breathe. Stretching only, 10-15 min.</div>
+            </div>
+        </div>
+    </section>
 
-    <h2>2. Health Data</h2>
-    <p>WellStride reads the following data from Apple Health (HealthKit) with your explicit permission:</p>
-    <ul>
-        <li>Heart rate variability (HRV)</li>
-        <li>Resting heart rate</li>
-        <li>Heart rate</li>
-        <li>VO2 Max</li>
-        <li>Sleep analysis (duration, stages)</li>
-        <li>Step count</li>
-        <li>Walking speed and gait metrics</li>
-        <li>Active energy burned</li>
-        <li>Flights climbed</li>
-        <li>Distance walked/run</li>
-    </ul>
-    <p>This data is processed <strong>entirely on your device</strong> to calculate your Recovery Score, Functional Age, and personalized workout recommendations. It is never transmitted to any server, third party, or external service.</p>
-    <p>WellStride may write heart rate measurements (from the camera-based heart rate feature) and completed workout data back to Apple Health with your permission.</p>
+    <section class="features">
+        <h2>Built for Your Body</h2>
+        <p class="lead">Not another app for 25-year-olds. Every feature designed for adults who want to stay strong, safe, and independent.</p>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon fi-green">&#x1F4CA;</div>
+                <h3>Recovery Score</h3>
+                <p>HRV, resting heart rate, sleep quality, and training load — combined into one number that tells you how ready you are.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fi-blue">&#x1F9EC;</div>
+                <h3>Functional Age</h3>
+                <p>How biologically young is your fitness? Based on VO2 Max, walking speed, and HRV norms from ACSM research. Watch it drop.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fi-orange">&#x1F6E1;&#xFE0F;</div>
+                <h3>Joint-Safe Workouts</h3>
+                <p>Bad knees? Shoulder issues? Tell us once — we filter out every exercise that could aggravate your joints. Automatically.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fi-red">&#x2764;&#xFE0F;</div>
+                <h3>Camera Heart Rate</h3>
+                <p>Place your finger on the camera. Get your heart rate in 20 seconds. No Apple Watch needed. Save directly to Apple Health.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fi-purple">&#x1F6A8;</div>
+                <h3>Fall Detection</h3>
+                <p>Your iPhone's accelerometer monitors for falls. If you don't respond in 15 seconds, it calls your emergency contact.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fi-teal">&#x1F6B6;</div>
+                <h3>Walking Speed Tracking</h3>
+                <p>The #1 predictor of longevity in adults over 50. Your iPhone tracks it silently. We surface the trend.</p>
+            </div>
+        </div>
+    </section>
 
-    <h2>3. Camera</h2>
-    <p>WellStride uses your iPhone's rear camera and flash solely for the optional heart rate measurement feature. The camera captures video frames that are processed in real-time on your device to detect your pulse. <strong>No photos, video, or images are ever captured, stored, or transmitted.</strong> Camera data exists only in temporary memory during the measurement and is immediately discarded.</p>
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <div>
+                    <h3>Wear your Apple Watch to bed</h3>
+                    <p>Or use the 30-second manual check-in if you don't have one.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <div>
+                    <h3>Open WellStride in the morning</h3>
+                    <p>Your Recovery Score and today's workout are ready and waiting.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <div>
+                    <h3>Do the workout</h3>
+                    <p>Guided timer, sets, rest periods, and form cues. Every exercise safe for 45+.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num">4</div>
+                <div>
+                    <h3>Track your progress</h3>
+                    <p>Watch your Functional Age drop. See your recovery trends. Share wins with family.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <h2>4. Motion Sensors</h2>
-    <p>WellStride uses your iPhone's accelerometer for the optional fall detection feature. Accelerometer data is processed in real-time on your device and is never stored or transmitted.</p>
+    <section class="privacy-banner">
+        <h2>Your Data Never Leaves Your Device</h2>
+        <p>We built WellStride the way health apps should be built.</p>
+        <div class="privacy-pills">
+            <span class="privacy-pill">No accounts</span>
+            <span class="privacy-pill">No cloud</span>
+            <span class="privacy-pill">No tracking</span>
+            <span class="privacy-pill">No ads</span>
+            <span class="privacy-pill">No analytics SDKs</span>
+            <span class="privacy-pill">Zero data collection</span>
+        </div>
+    </section>
 
-    <h2>5. Data Storage</h2>
-    <p>Your preferences, workout history, Recovery Score history, and Functional Age data are stored locally on your device using iOS standard storage (UserDefaults). This data is included in your iCloud backup if you have iCloud Backup enabled on your device, subject to Apple's iCloud privacy practices.</p>
+    <section class="bottom-cta">
+        <h2>Start Moving Well</h2>
+        <p>One-time purchase. Yours forever. No subscriptions. No hidden fees.</p>
+        <a href="#">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="app-store-badge">
+        </a>
+    </section>
 
-    <h2>6. Third-Party Services</h2>
-    <p>WellStride does not use any third-party analytics, advertising, tracking, or data collection services. There are no SDKs, pixels, or trackers of any kind in the app.</p>
+    <footer class="footer">
+        <p>&copy; 2026 Cowboy State Development LLC &middot; <a href="privacy.html">Privacy Policy</a></p>
+        <p style="margin-top: 6px;">WellStride is not a medical device. For informational and fitness purposes only.</p>
+    </footer>
 
-    <h2>7. In-App Purchases</h2>
-    <p>WellStride offers a one-time premium purchase processed entirely through Apple's App Store. We do not collect or have access to your payment information. All purchase transactions are handled by Apple subject to Apple's privacy policy.</p>
-
-    <h2>8. Children's Privacy</h2>
-    <p>WellStride is designed for adults and is not directed at children under 13. We do not knowingly collect information from children.</p>
-
-    <h2>9. Changes to This Policy</h2>
-    <p>If we update this privacy policy, we will post the revised version here with a new "Last updated" date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-
-    <h2>10. Contact</h2>
-    <p>If you have questions about this privacy policy or WellStride's data practices, contact us at:</p>
-    <p><strong>Cowboy State Development LLC</strong><br>
-    Email: stark@cowboystateops.com</p>
-
-    <hr style="margin-top: 3em; border: none; border-top: 1px solid #ddd;">
-    <p style="font-size: 0.85em; color: #666;">&copy; 2026 Cowboy State Development LLC. All rights reserved.</p>
 </body>
 </html>
