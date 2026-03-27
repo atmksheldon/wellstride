@@ -41,9 +41,9 @@ struct PrivacyPolicyView: View {
                     "If we update this privacy policy, we will post the revised version here with a new date. Continued use of the app constitutes acceptance of the updated policy.")
 
                 section("Contact",
-                    "If you have questions about this privacy policy, contact us at:\n\nCowboy State Development LLC\nstark@cowboystateops.com")
+                    "If you have questions about this privacy policy, contact us at:\n\nCowboy State LLC\nstark@cowboystateops.com")
 
-                Text("© 2026 Cowboy State Development LLC. All rights reserved.")
+                Text("© 2026 Cowboy State LLC. All rights reserved.")
                     .font(.caption)
                     .foregroundStyle(.tertiary)
                     .padding(.top, 12)

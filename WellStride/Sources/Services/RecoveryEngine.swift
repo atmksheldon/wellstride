@@ -281,7 +281,7 @@ final class RecoveryEngine: ObservableObject {
         let acuteChronicRatio = calculateACRatio(energyData: energyData)
 
         // Yesterday's load
-        let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: Date())!
+        guard let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: Date()) else { return }
         let yesterdayKey = Calendar.current.startOfDay(for: yesterday)
         let priorDayLoad = energyData[yesterdayKey] ?? 0
 
@@ -392,7 +392,7 @@ final class RecoveryEngine: ObservableObject {
 
         // Consistency: workouts completed in last 28 days
         let recentWorkouts = recoveryHistory.filter {
-            $0.date > Calendar.current.date(byAdding: .day, value: -28, to: Date())!
+            $0.date > (Calendar.current.date(byAdding: .day, value: -28, to: Date()) ?? Date())
         }.count
         let consistencyBonus = min(1.0, Double(recentWorkouts) / 16.0) // 4/week * 4 weeks = 16
 
@@ -449,7 +449,7 @@ final class RecoveryEngine: ObservableObject {
         recoveryHistory.append(recovery)
 
         // Keep last 90 days
-        let cutoff = calendar.date(byAdding: .day, value: -90, to: Date())!
+        guard let cutoff = calendar.date(byAdding: .day, value: -90, to: Date()) else { return }
         recoveryHistory.removeAll { $0.date < cutoff }
 
         saveHistory()

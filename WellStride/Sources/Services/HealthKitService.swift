@@ -84,7 +84,9 @@ final class HealthKitService: ObservableObject {
             )
             isAuthorized = true
         } catch {
+            #if DEBUG
             print("HealthKit authorization failed: \(error.localizedDescription)")
+            #endif
         }
     }
 
@@ -137,7 +139,7 @@ final class HealthKitService: ObservableObject {
             return nil
         }
 
-        let startDate = Calendar.current.date(byAdding: .day, value: -days, to: Date())!
+        guard let startDate = Calendar.current.date(byAdding: .day, value: -days, to: Date()) else { return nil }
         let predicate = HKQuery.predicateForSamples(
             withStart: startDate,
             end: Date(),
@@ -167,7 +169,7 @@ final class HealthKitService: ObservableObject {
         }
 
         // Look at the last 24 hours
-        let startDate = Calendar.current.date(byAdding: .hour, value: -24, to: Date())!
+        guard let startDate = Calendar.current.date(byAdding: .hour, value: -24, to: Date()) else { return nil }
         let predicate = HKQuery.predicateForSamples(
             withStart: startDate,
             end: Date(),
@@ -236,7 +238,7 @@ final class HealthKitService: ObservableObject {
         }
 
         let calendar = Calendar.current
-        let startDate = calendar.date(byAdding: .day, value: -days, to: Date())!
+        guard let startDate = calendar.date(byAdding: .day, value: -days, to: Date()) else { return [:] }
         let predicate = HKQuery.predicateForSamples(
             withStart: startDate,
             end: Date(),
@@ -275,7 +277,7 @@ final class HealthKitService: ObservableObject {
         }
 
         let calendar = Calendar.current
-        let startDate = calendar.date(byAdding: .day, value: -days, to: Date())!
+        guard let startDate = calendar.date(byAdding: .day, value: -days, to: Date()) else { return 0.5 }
         let predicate = HKQuery.predicateForSamples(
             withStart: startDate,
             end: Date(),
@@ -305,7 +307,7 @@ final class HealthKitService: ObservableObject {
 
                 for sample in samples {
                     let sampleDay = calendar.startOfDay(for: sample.startDate)
-                    if lastDate == nil || !calendar.isDate(sampleDay, inSameDayAs: lastDate!) {
+                    if lastDate.map({ calendar.isDate(sampleDay, inSameDayAs: $0) }) != true {
                         bedtimes.append(sample.startDate)
                         lastDate = sampleDay
                     }
@@ -438,7 +440,9 @@ final class HealthKitService: ObservableObject {
         do {
             try await store.save(sample)
         } catch {
+            #if DEBUG
             print("Failed to save heart rate: \(error.localizedDescription)")
+            #endif
         }
     }
 }

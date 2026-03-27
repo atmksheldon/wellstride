@@ -39,7 +39,9 @@ final class StoreService: ObservableObject {
             let products = try await Product.products(for: [Self.premiumProductID])
             product = products.first
         } catch {
+            #if DEBUG
             print("Failed to load products: \(error)")
+            #endif
         }
     }
 

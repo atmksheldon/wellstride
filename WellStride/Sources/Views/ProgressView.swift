@@ -124,8 +124,7 @@ struct WellStrideProgressView: View {
                         .foregroundStyle(.secondary)
 
                     // Show what data we have
-                    if !recoveryEngine.recoveryHistory.isEmpty {
-                        let latest = recoveryEngine.recoveryHistory.last!
+                    if let latest = recoveryEngine.recoveryHistory.last {
                         HStack {
                             Text("Latest: \(latest.recoveryScore)")
                                 .font(.caption.weight(.medium))
@@ -178,11 +177,11 @@ struct WellStrideProgressView: View {
                 .font(.headline)
 
             let calendar = Calendar.current
-            let weekStart = calendar.date(from: calendar.dateComponents([.yearForWeekOfYear, .weekOfYear], from: Date()))!
+            let weekStart = calendar.date(from: calendar.dateComponents([.yearForWeekOfYear, .weekOfYear], from: Date())) ?? Date()
 
             HStack(spacing: 6) {
                 ForEach(0..<7, id: \.self) { dayOffset in
-                    let date = calendar.date(byAdding: .day, value: dayOffset, to: weekStart)!
+                    let date = calendar.date(byAdding: .day, value: dayOffset, to: weekStart) ?? Date()
                     let dayName = date.formatted(.dateTime.weekday(.narrow))
                     let isToday = calendar.isDateInToday(date)
                     let recovery = recoveryEngine.recoveryHistory.first {
@@ -199,7 +198,7 @@ struct WellStrideProgressView: View {
 
                         ZStack {
                             Circle()
-                                .fill(recovery != nil ? tierColor(recovery!.tier).opacity(0.3) : Color.gray.opacity(0.1))
+                                .fill(recovery.map { tierColor($0.tier).opacity(0.3) } ?? Color.gray.opacity(0.1))
                                 .frame(width: 36, height: 36)
 
                             if let recovery {

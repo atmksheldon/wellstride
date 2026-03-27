@@ -78,7 +78,8 @@ struct FallAlertView: View {
 
                 // Emergency button
                 Button {
-                    if let url = URL(string: "tel://911") {
+                    if let url = URL(string: "tel://911"),
+                       UIApplication.shared.canOpenURL(url) {
                         UIApplication.shared.open(url)
                     }
                 } label: {

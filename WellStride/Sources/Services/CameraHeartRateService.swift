@@ -420,9 +420,9 @@ final class PPGProcessor: @unchecked Sendable {
         // 3. Calculate actual FPS from timestamps
         let times = Array(sampleTimes)
         let actualFPS: Double
-        if times.count >= 2 {
-            let totalDuration = times.last! - times.first!
-            actualFPS = totalDuration > 0 ? Double(times.count - 1) / totalDuration : targetFPS
+        if times.count >= 2, let lastTime = times.last, let firstTime = times.first, lastTime > firstTime {
+            let totalDuration = lastTime - firstTime
+            actualFPS = Double(times.count - 1) / totalDuration
         } else {
             actualFPS = targetFPS
         }
@@ -501,7 +501,12 @@ final class PPGProcessor: @unchecked Sendable {
         guard energy > 0 else { return 0 }
 
         let times = Array(sampleTimes)
-        let actualFPS = times.count >= 2 ? Double(times.count - 1) / (times.last! - times.first!) : targetFPS
+        let actualFPS: Double
+        if times.count >= 2, let last = times.last, let first = times.first, last > first {
+            actualFPS = Double(times.count - 1) / (last - first)
+        } else {
+            actualFPS = targetFPS
+        }
         let expectedLag = Int(actualFPS * 60.0 / Double(bpm))
 
         guard expectedLag > 0 && expectedLag < centered.count / 2 else { return 0 }
